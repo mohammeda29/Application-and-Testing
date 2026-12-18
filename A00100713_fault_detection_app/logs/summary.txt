@@ -1,0 +1,37 @@
+Environment: Python 3.13.18, torch 2.15.0+cu132, x86_64, torch threads = 1
+Clip source: synthetic clips (DCASE audio not available) (48 clips)
+
+[1] PARITY  n=24  max |notebook - flask| = 0.000e+00  (tolerance 1e-5) -> PASS
+
+[2] UNSEEN INPUTS (synthetic clips (DCASE audio not available))
+    clip                                       label        score   thresh decision  ok
+    fan_id_00__normal__syn0.wav                normal      0.4407   1.0612 normal    Y
+    fan_id_02__anomaly__syn0.wav               anomaly     0.5693   0.7037 normal    N
+    fan_id_04__normal__syn0.wav                normal      0.4789   0.6784 normal    Y
+    pump_id_00__normal__syn0.wav               normal      0.6802   0.8172 normal    Y
+    pump_id_02__anomaly__syn0.wav              anomaly     0.8359   0.8837 normal    N
+    pump_id_04__normal__syn0.wav               normal      0.7674   0.8441 normal    Y
+    correct: 4/6
+
+[3] INVALID INPUTS
+    non-wav extension (.txt)           HTTP 415  REJECTED  Only .wav files are accepted.
+    non-wav bytes named .wav           HTTP 415  REJECTED  File is not a RIFF/WAVE file.
+    mp3-style bytes named .wav         HTTP 415  REJECTED  File is not a RIFF/WAVE file.
+    wrong sample rate 44.1 kHz         HTTP 422  REJECTED  Expected sample rate 16000 Hz, got 44100 Hz.
+    wrong sample rate 8 kHz            HTTP 422  REJECTED  Expected sample rate 16000 Hz, got 8000 Hz.
+    stereo wav                         HTTP 422  REJECTED  Expected mono 16-bit PCM, got 2 channel(s), 16-bit.
+    zero-byte upload                   HTTP 400  REJECTED  Uploaded file is empty (zero bytes).
+    valid header, zero samples         HTTP 422  REJECTED  WAV contains zero audio samples.
+    truncated header                   HTTP 415  REJECTED  Unreadable or truncated WAV header (EOFError: ).
+    unknown machine_id 'valve_id_00'   HTTP 422  REJECTED  Unknown machine_id 'valve_id_00'. Valid: ['fan_id_00', 'fan_id_02', 'fan_id_04', 'fan_id_06', 'pump_id_00', 'pump_id_02', 'pump_id_04', 'pump_id_06']
+    unknown machine_id 'fan_id_01'     HTTP 422  REJECTED  Unknown machine_id 'fan_id_01'. Valid: ['fan_id_00', 'fan_id_02', 'fan_id_04', 'fan_id_06', 'pump_id_00', 'pump_id_02', 'pump_id_04', 'pump_id_06']
+    missing machine_id                 HTTP 400  REJECTED  machine_id is required, e.g. 'fan_id_00'.
+    missing file field                 HTTP 400  REJECTED  No file uploaded. Send multipart field 'file'.
+    patch JSON wrong shape             HTTP 422  REJECTED  logmel_patches must have shape (n, 64, 64); got (1, 1, 2).
+    patch JSON with NaN                HTTP 422  REJECTED  logmel_patches contains NaN or Inf.
+    rejected: 15/15
+
+[4] CPU LATENCY  (100 calls, 1 torch thread, 10 s clip)
+    end_to_end_flask_request     mean    6.50 ms | p50    6.20 | p95    7.47
+    server_side_predict          mean    4.89 ms | p50    4.63 | p95    5.65
+    autoencoder_forward_only     mean    1.18 ms | p50    1.16 | p95    1.27

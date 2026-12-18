@@ -1,0 +1,65 @@
+{
+  "source": "synthetic clips (DCASE audio not available)",
+  "rows": [
+    {
+      "clip": "fan_id_00__normal__syn0.wav",
+      "machine_id": "fan_id_00",
+      "label": "normal",
+      "score": 0.44070717692375183,
+      "threshold": 1.0612189471721651,
+      "decision": "normal",
+      "correct": true,
+      "cpu_latency_ms": 5.253
+    },
+    {
+      "clip": "fan_id_02__anomaly__syn0.wav",
+      "machine_id": "fan_id_02",
+      "label": "anomaly",
+      "score": 0.569337010383606,
+      "threshold": 0.7037323117256165,
+      "decision": "normal",
+      "correct": false,
+      "cpu_latency_ms": 5.792
+    },
+    {
+      "clip": "fan_id_04__normal__syn0.wav",
+      "machine_id": "fan_id_04",
+      "label": "normal",
+      "score": 0.4789256453514099,
+      "threshold": 0.6783750802278519,
+      "decision": "normal",
+      "correct": true,
+      "cpu_latency_ms": 5.444
+    },
+    {
+      "clip": "pump_id_00__normal__syn0.wav",
+      "machine_id": "pump_id_00",
+      "label": "normal",
+      "score": 0.6802138090133667,
+      "threshold": 0.8172216266393661,
+      "decision": "normal",
+      "correct": true,
+      "cpu_latency_ms": 5.502
+    },
+    {
+      "clip": "pump_id_02__anomaly__syn0.wav",
+      "machine_id": "pump_id_02",
+      "label": "anomaly",
+      "score": 0.8359073400497437,
+      "threshold": 0.883714571595192,
+      "decision": "normal",
+      "correct": false,
+      "cpu_latency_ms": 5.454
+    },
+    {
+      "clip": "pump_id_04__normal__syn0.wav",
+      "machine_id": "pump_id_04",
+      "label": "normal",
+      "score": 0.767371654510498,
+      "threshold": 0.8441494524478913,
+      "decision": "normal",
+      "correct": true,
+      "cpu_latency_ms": 5.418
+    }
+  ]
+}

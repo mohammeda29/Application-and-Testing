@@ -1,0 +1,225 @@
+{
+  "source": "synthetic clips (DCASE audio not available)",
+  "tolerance": 1e-05,
+  "n": 24,
+  "max_abs_diff": 0.0,
+  "pass": true,
+  "rows": [
+    {
+      "clip": "fan_id_00__normal__syn0.wav",
+      "machine_id": "fan_id_00",
+      "notebook_score": 0.44070717692375183,
+      "flask_wav_score": 0.44070717692375183,
+      "flask_patch_score": 0.44070717692375183,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "fan_id_00__normal__syn1.wav",
+      "machine_id": "fan_id_00",
+      "notebook_score": 0.43339651823043823,
+      "flask_wav_score": 0.43339651823043823,
+      "flask_patch_score": 0.43339651823043823,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "fan_id_00__normal__syn2.wav",
+      "machine_id": "fan_id_00",
+      "notebook_score": 0.4970996379852295,
+      "flask_wav_score": 0.4970996379852295,
+      "flask_patch_score": 0.4970996379852295,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "fan_id_02__normal__syn0.wav",
+      "machine_id": "fan_id_02",
+      "notebook_score": 0.5317391157150269,
+      "flask_wav_score": 0.5317391157150269,
+      "flask_patch_score": 0.5317391157150269,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "fan_id_02__normal__syn1.wav",
+      "machine_id": "fan_id_02",
+      "notebook_score": 0.49480000138282776,
+      "flask_wav_score": 0.49480000138282776,
+      "flask_patch_score": 0.49480000138282776,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "fan_id_02__normal__syn2.wav",
+      "machine_id": "fan_id_02",
+      "notebook_score": 0.4851391315460205,
+      "flask_wav_score": 0.4851391315460205,
+      "flask_patch_score": 0.4851391315460205,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "fan_id_04__normal__syn0.wav",
+      "machine_id": "fan_id_04",
+      "notebook_score": 0.4789256453514099,
+      "flask_wav_score": 0.4789256453514099,
+      "flask_patch_score": 0.4789256453514099,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "fan_id_04__normal__syn1.wav",
+      "machine_id": "fan_id_04",
+      "notebook_score": 0.43607696890830994,
+      "flask_wav_score": 0.43607696890830994,
+      "flask_patch_score": 0.43607696890830994,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "fan_id_04__normal__syn2.wav",
+      "machine_id": "fan_id_04",
+      "notebook_score": 0.4488189220428467,
+      "flask_wav_score": 0.4488189220428467,
+      "flask_patch_score": 0.4488189220428467,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "fan_id_06__normal__syn0.wav",
+      "machine_id": "fan_id_06",
+      "notebook_score": 0.4656965732574463,
+      "flask_wav_score": 0.4656965732574463,
+      "flask_patch_score": 0.4656965732574463,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "fan_id_06__normal__syn1.wav",
+      "machine_id": "fan_id_06",
+      "notebook_score": 0.4792121946811676,
+      "flask_wav_score": 0.4792121946811676,
+      "flask_patch_score": 0.4792121946811676,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "fan_id_06__normal__syn2.wav",
+      "machine_id": "fan_id_06",
+      "notebook_score": 0.47406044602394104,
+      "flask_wav_score": 0.47406044602394104,
+      "flask_patch_score": 0.47406044602394104,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "pump_id_00__normal__syn0.wav",
+      "machine_id": "pump_id_00",
+      "notebook_score": 0.6802138090133667,
+      "flask_wav_score": 0.6802138090133667,
+      "flask_patch_score": 0.6802138090133667,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "pump_id_00__normal__syn1.wav",
+      "machine_id": "pump_id_00",
+      "notebook_score": 0.6499631404876709,
+      "flask_wav_score": 0.6499631404876709,
+      "flask_patch_score": 0.6499631404876709,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "pump_id_00__normal__syn2.wav",
+      "machine_id": "pump_id_00",
+      "notebook_score": 0.6427431106567383,
+      "flask_wav_score": 0.6427431106567383,
+      "flask_patch_score": 0.6427431106567383,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "pump_id_02__normal__syn0.wav",
+      "machine_id": "pump_id_02",
+      "notebook_score": 0.747802197933197,
+      "flask_wav_score": 0.747802197933197,
+      "flask_patch_score": 0.747802197933197,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "pump_id_02__normal__syn1.wav",
+      "machine_id": "pump_id_02",
+      "notebook_score": 0.7489479780197144,
+      "flask_wav_score": 0.7489479780197144,
+      "flask_patch_score": 0.7489479780197144,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "pump_id_02__normal__syn2.wav",
+      "machine_id": "pump_id_02",
+      "notebook_score": 0.6789178252220154,
+      "flask_wav_score": 0.6789178252220154,
+      "flask_patch_score": 0.6789178252220154,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "pump_id_04__normal__syn0.wav",
+      "machine_id": "pump_id_04",
+      "notebook_score": 0.767371654510498,
+      "flask_wav_score": 0.767371654510498,
+      "flask_patch_score": 0.767371654510498,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "pump_id_04__normal__syn1.wav",
+      "machine_id": "pump_id_04",
+      "notebook_score": 0.6510048508644104,
+      "flask_wav_score": 0.6510048508644104,
+      "flask_patch_score": 0.6510048508644104,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "pump_id_04__normal__syn2.wav",
+      "machine_id": "pump_id_04",
+      "notebook_score": 0.6846113801002502,
+      "flask_wav_score": 0.6846113801002502,
+      "flask_patch_score": 0.6846113801002502,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "pump_id_06__normal__syn0.wav",
+      "machine_id": "pump_id_06",
+      "notebook_score": 0.5397324562072754,
+      "flask_wav_score": 0.5397324562072754,
+      "flask_patch_score": 0.5397324562072754,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "pump_id_06__normal__syn1.wav",
+      "machine_id": "pump_id_06",
+      "notebook_score": 0.550687849521637,
+      "flask_wav_score": 0.550687849521637,
+      "flask_patch_score": 0.550687849521637,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    },
+    {
+      "clip": "pump_id_06__normal__syn2.wav",
+      "machine_id": "pump_id_06",
+      "notebook_score": 0.5421522855758667,
+      "flask_wav_score": 0.5421522855758667,
+      "flask_patch_score": 0.5421522855758667,
+      "abs_diff_wav": 0.0,
+      "abs_diff_patch": 0.0
+    }
+  ]
+}

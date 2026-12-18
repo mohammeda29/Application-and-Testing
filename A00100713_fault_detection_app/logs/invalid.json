@@ -1,0 +1,94 @@
+{
+  "rows": [
+    {
+      "case": "non-wav extension (.txt)",
+      "status": 415,
+      "error": "Only .wav files are accepted.",
+      "rejected": true
+    },
+    {
+      "case": "non-wav bytes named .wav",
+      "status": 415,
+      "error": "File is not a RIFF/WAVE file.",
+      "rejected": true
+    },
+    {
+      "case": "mp3-style bytes named .wav",
+      "status": 415,
+      "error": "File is not a RIFF/WAVE file.",
+      "rejected": true
+    },
+    {
+      "case": "wrong sample rate 44.1 kHz",
+      "status": 422,
+      "error": "Expected sample rate 16000 Hz, got 44100 Hz.",
+      "rejected": true
+    },
+    {
+      "case": "wrong sample rate 8 kHz",
+      "status": 422,
+      "error": "Expected sample rate 16000 Hz, got 8000 Hz.",
+      "rejected": true
+    },
+    {
+      "case": "stereo wav",
+      "status": 422,
+      "error": "Expected mono 16-bit PCM, got 2 channel(s), 16-bit.",
+      "rejected": true
+    },
+    {
+      "case": "zero-byte upload",
+      "status": 400,
+      "error": "Uploaded file is empty (zero bytes).",
+      "rejected": true
+    },
+    {
+      "case": "valid header, zero samples",
+      "status": 422,
+      "error": "WAV contains zero audio samples.",
+      "rejected": true
+    },
+    {
+      "case": "truncated header",
+      "status": 415,
+      "error": "Unreadable or truncated WAV header (EOFError: ).",
+      "rejected": true
+    },
+    {
+      "case": "unknown machine_id 'valve_id_00'",
+      "status": 422,
+      "error": "Unknown machine_id 'valve_id_00'. Valid: ['fan_id_00', 'fan_id_02', 'fan_id_04', 'fan_id_06', 'pump_id_00', 'pump_id_02', 'pump_id_04', 'pump_id_06']",
+      "rejected": true
+    },
+    {
+      "case": "unknown machine_id 'fan_id_01'",
+      "status": 422,
+      "error": "Unknown machine_id 'fan_id_01'. Valid: ['fan_id_00', 'fan_id_02', 'fan_id_04', 'fan_id_06', 'pump_id_00', 'pump_id_02', 'pump_id_04', 'pump_id_06']",
+      "rejected": true
+    },
+    {
+      "case": "missing machine_id",
+      "status": 400,
+      "error": "machine_id is required, e.g. 'fan_id_00'.",
+      "rejected": true
+    },
+    {
+      "case": "missing file field",
+      "status": 400,
+      "error": "No file uploaded. Send multipart field 'file'.",
+      "rejected": true
+    },
+    {
+      "case": "patch JSON wrong shape",
+      "status": 422,
+      "error": "logmel_patches must have shape (n, 64, 64); got (1, 1, 2).",
+      "rejected": true
+    },
+    {
+      "case": "patch JSON with NaN",
+      "status": 422,
+      "error": "logmel_patches contains NaN or Inf.",
+      "rejected": true
+    }
+  ]
+}

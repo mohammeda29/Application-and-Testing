@@ -1,0 +1,232 @@
+{
+  "project": "Machine Fault Detection from Sound",
+  "source_slides": "Machine_fault_detection_proposal_.pptx",
+  "scope": [
+    "dev_data_fan",
+    "dev_data_pump"
+  ],
+  "seed": 42,
+  "cpu_budget": {
+    "clips_per_id": 600,
+    "fit_patches": 4000,
+    "val_patches": 800,
+    "calib_patches": 800,
+    "eval_clips": 120,
+    "proxy_positives": 60,
+    "batch": 128,
+    "pca_components": 16
+  },
+  "ids_by_dataset": {
+    "fan": [
+      "fan_id_00",
+      "fan_id_02",
+      "fan_id_04",
+      "fan_id_06"
+    ],
+    "pump": [
+      "pump_id_00",
+      "pump_id_02",
+      "pump_id_04",
+      "pump_id_06"
+    ]
+  },
+  "mel": {
+    "sample_rate": 16000,
+    "n_fft": 1024,
+    "hop_length": 512,
+    "n_mels": 64,
+    "power": 2.0,
+    "log_floor": 1e-10
+  },
+  "patch": {
+    "height": 64,
+    "width": 64,
+    "stride_frames": 64,
+    "patches_per_clip": 4
+  },
+  "split": {
+    "ratios": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "group_size": 10,
+    "unit": "recording, before patch use"
+  },
+  "normalisation": {
+    "fan_id_00": {
+      "mean": -3.0509932041168213,
+      "std": 0.9095737934112549,
+      "fit_clips": 425,
+      "fit_patches": 1700
+    },
+    "fan_id_02": {
+      "mean": -2.8415966033935547,
+      "std": 0.8313936591148376,
+      "fit_clips": 421,
+      "fit_patches": 1684
+    },
+    "fan_id_04": {
+      "mean": -2.95686411857605,
+      "std": 0.8927743434906006,
+      "fit_clips": 420,
+      "fit_patches": 1680
+    },
+    "fan_id_06": {
+      "mean": -2.9522414207458496,
+      "std": 0.9024718403816223,
+      "fit_clips": 425,
+      "fit_patches": 1700
+    },
+    "pump_id_00": {
+      "mean": -2.910426139831543,
+      "std": 0.7931271195411682,
+      "fit_clips": 426,
+      "fit_patches": 1704
+    },
+    "pump_id_02": {
+      "mean": -2.916461944580078,
+      "std": 0.8136022686958313,
+      "fit_clips": 424,
+      "fit_patches": 1696
+    },
+    "pump_id_04": {
+      "mean": -2.7911033630371094,
+      "std": 0.6768531203269958,
+      "fit_clips": 420,
+      "fit_patches": 1680
+    },
+    "pump_id_06": {
+      "mean": -3.050363302230835,
+      "std": 0.9365755319595337,
+      "fit_clips": 420,
+      "fit_patches": 1680
+    }
+  },
+  "channels": [
+    8,
+    16,
+    32
+  ],
+  "thresholds": {
+    "fan_id_00": 1.0612189471721651,
+    "fan_id_02": 0.7037323117256165,
+    "fan_id_04": 0.6783750802278519,
+    "fan_id_06": 0.6170480608940125,
+    "pump_id_00": 0.8172216266393661,
+    "pump_id_02": 0.883714571595192,
+    "pump_id_04": 0.8441494524478913,
+    "pump_id_06": 1.0918164253234863
+  },
+  "checkpoints": {
+    "fan_id_00": "ae_fan_id_00.pth",
+    "fan_id_02": "ae_fan_id_02.pth",
+    "fan_id_04": "ae_fan_id_04.pth",
+    "fan_id_06": "ae_fan_id_06.pth",
+    "pump_id_00": "ae_pump_id_00.pth",
+    "pump_id_02": "ae_pump_id_02.pth",
+    "pump_id_04": "ae_pump_id_04.pth",
+    "pump_id_06": "ae_pump_id_06.pth"
+  },
+  "score_rule": "mean patch reconstruction MSE per clip; one threshold per ID",
+  "threshold_rule": "95th percentile of calibration normal scores, per ID",
+  "results": [
+    {
+      "machine_id": "fan_id_00",
+      "dataset": "fan",
+      "ae_auc": 0.9983,
+      "ae_pAUC@0.1": 0.9826,
+      "pca_auc": 1.0,
+      "pca_pAUC@0.1": 1.0,
+      "false_alarm_rate": 0.125,
+      "proxy_recall": 1.0,
+      "threshold": 1.061219,
+      "best_epoch": 2
+    },
+    {
+      "machine_id": "fan_id_02",
+      "dataset": "fan",
+      "ae_auc": 1.0,
+      "ae_pAUC@0.1": 1.0,
+      "pca_auc": 1.0,
+      "pca_pAUC@0.1": 1.0,
+      "false_alarm_rate": 0.0333,
+      "proxy_recall": 1.0,
+      "threshold": 0.703732,
+      "best_epoch": 2
+    },
+    {
+      "machine_id": "fan_id_04",
+      "dataset": "fan",
+      "ae_auc": 1.0,
+      "ae_pAUC@0.1": 1.0,
+      "pca_auc": 1.0,
+      "pca_pAUC@0.1": 1.0,
+      "false_alarm_rate": 0.0333,
+      "proxy_recall": 1.0,
+      "threshold": 0.678375,
+      "best_epoch": 2
+    },
+    {
+      "machine_id": "fan_id_06",
+      "dataset": "fan",
+      "ae_auc": 1.0,
+      "ae_pAUC@0.1": 1.0,
+      "pca_auc": 1.0,
+      "pca_pAUC@0.1": 1.0,
+      "false_alarm_rate": 0.0333,
+      "proxy_recall": 1.0,
+      "threshold": 0.617048,
+      "best_epoch": 2
+    },
+    {
+      "machine_id": "pump_id_00",
+      "dataset": "pump",
+      "ae_auc": 1.0,
+      "ae_pAUC@0.1": 1.0,
+      "pca_auc": 1.0,
+      "pca_pAUC@0.1": 1.0,
+      "false_alarm_rate": 0.0,
+      "proxy_recall": 1.0,
+      "threshold": 0.817222,
+      "best_epoch": 2
+    },
+    {
+      "machine_id": "pump_id_02",
+      "dataset": "pump",
+      "ae_auc": 1.0,
+      "ae_pAUC@0.1": 1.0,
+      "pca_auc": 1.0,
+      "pca_pAUC@0.1": 1.0,
+      "false_alarm_rate": 0.0333,
+      "proxy_recall": 1.0,
+      "threshold": 0.883715,
+      "best_epoch": 2
+    },
+    {
+      "machine_id": "pump_id_04",
+      "dataset": "pump",
+      "ae_auc": 1.0,
+      "ae_pAUC@0.1": 1.0,
+      "pca_auc": 1.0,
+      "pca_pAUC@0.1": 1.0,
+      "false_alarm_rate": 0.025,
+      "proxy_recall": 1.0,
+      "threshold": 0.844149,
+      "best_epoch": 2
+    },
+    {
+      "machine_id": "pump_id_06",
+      "dataset": "pump",
+      "ae_auc": 0.9973,
+      "ae_pAUC@0.1": 0.9729,
+      "pca_auc": 1.0,
+      "pca_pAUC@0.1": 1.0,
+      "false_alarm_rate": 0.0917,
+      "proxy_recall": 1.0,
+      "threshold": 1.091816,
+      "best_epoch": 2
+    }
+  ],
+  "proxy_note": "Validation positives are synthetic proxies; official DCASE test sets were not loaded."
+}
